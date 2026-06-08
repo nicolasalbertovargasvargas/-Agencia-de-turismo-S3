@@ -8,7 +8,6 @@ package model;
  * (p.ej. gastronomía, naturaleza, cultura, etc.).**
  *
  * @author Nicolás Vargas
- * 
  * @see Empleado
  * @see Persona
  */
